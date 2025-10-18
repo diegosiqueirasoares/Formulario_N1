@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+
+<body>
+
+    <main>
+
+        <!-- form - é o container principal do formulário -->
+        <!-- action é o atributo que define o destino para onde os dados do formulário serão enviados -->
+        <form action="">
+            <fieldset>
+                <legend>Preencha os campos abaixo</legend>
+
+
+                <div>
+                    <!-- label (etiqueta,rótulo,selo) define um rótulo/etiqueta para vários elementos: -->
+                    <label for="nome">Nome:</label>
+                    <!-- INPUT (entrada) é a tag mais importante do formulário. Ela especifica um campo de entrada onde o usuário pode inserir dados. -->
+                     <!--name: o nome dado ao input.  -->
+                    <!--id: a identificação do input.  -->
+                    <!--placeholder: o texto exibido dentro do input para o usuário  -->
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome" />
+                </div>
+
+                <div>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+                </div>
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+                </div>
+                <div>
+                    <label for="data">Data de Nascimento:</label>
+                    <input type="date" name="data" id="data">
+                </div>
+                <div>
+                    <label for="nomeDaMae">Nome da Mãe:</label>
+                    <input type="text" name="nomeDaMae" id="nomeDaMae" placeholder="Digite o nome da sua mãe">
+                </div>
+
+                <div>
+                    <label for="estado">Estado:</label>
+
+                    <select name="estado" id="estado">
+                        <option value="AC">AC</option>
+                        <option value="RJ">RJ</option>
+                        <option value="SP">SP</option>
+                        <option value="ES">ES</option>
+
+                    </select>
+
+                </div>
+                <div>
+                    <label for="tamanho">Tamanho da roupa:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option value="p">P</option>
+                        <option value="m">M</option>
+                        <option value="g">G</option>
+                        <option value="gg">GG</option>
+                    </select>
+                </div>
+
+                <!-- CHECKBOX -->
+            </fieldset>
+            <fieldset>
+                <legend>Selecione o que você deseja:</legend>
+
+                <div>
+                    <input type="checkbox" name="participar" id="participar" checked>
+                    <label for="participar">Assistir a aula</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="camera" id="camera">
+                    <label for="camera">Ligar a câmera</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="microfone" id="microfone">
+                    <label for="microfone">Ligar o microfone</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="chat" id="chat">
+                    <label for="chat">Ter acesso ao chat</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Selecione seu gênero:</legend>
+                
+                <!-- O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo. -->
+                <input type="radio" name="genero" id="masculino">
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" name="genero" id="feminino"/>
+                <label for="feminino">Feminino</label>
+
+                <input type="radio" name="genero" id="outro">
+                <label for="outro">Prefiro não informar</label>
+
+              
+
+            </fieldset>
+        </form>
+
+
+    </main>
+
+</body>
+
+</html>
